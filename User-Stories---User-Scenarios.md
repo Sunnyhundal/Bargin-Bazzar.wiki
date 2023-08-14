@@ -1,4 +1,4 @@
-We will need to generate user stories or scenarios for the functions of our project.
+We will need to generate user stories or scenarios for the [functions](https://github.com/Sunnyhundal/Group-7_Project-8/wiki/Project-selection#functions) of our project.
 
 ## User Stories
 
