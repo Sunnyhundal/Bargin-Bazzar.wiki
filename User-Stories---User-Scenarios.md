@@ -1,0 +1,19 @@
+We will need to generate user stories or scenarios for the functions of our project.
+
+## User Stories
+
+**A user story describes how users will interact with your application**
+
+* They have the form: As a ______, I want to ______, because ______.
+* eg. As a user, I want to be able to save posts, because I want to review them later.
+* User stories can also be negated: As a _____, I shouldn't be able to ______, because _____.
+* eg. As a user, I shouldn't be able to edit other users posts, because I don't own those posts.
+
+## User Scenarios
+
+**A user scenario is a syntactic alternative to user stories**
+
+They have the form: Given _____, when ______, then ______.
+eg. Given that I am logged in, when I click favourite on a post, then it is added to my favourites.
+You can also chain on an and to user stories/scenarios
+eg. Given that I am logged in, when I click favourite on a post, then it is added to my favourites and the save icon will change to indicate success.
