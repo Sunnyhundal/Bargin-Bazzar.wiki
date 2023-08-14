@@ -1,1 +1,1 @@
-Welcome to the Group-7_Project-8 wiki!
+# Group 7 Project Wiki
