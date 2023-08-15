@@ -9,6 +9,7 @@
 * Wire/mockup
 
 Look at sites for design ideas:
+
 * [Facebook Market](https://www.facebook.com/marketplace/victoria/)
 * [Varagesale](https://www.varagesale.com/)
 * [OfferUp](https://offerup.com/)
