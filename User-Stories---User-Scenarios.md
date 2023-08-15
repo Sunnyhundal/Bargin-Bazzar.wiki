@@ -31,3 +31,16 @@ Use Scenarios:
 * Given that I am a buyer, when I visit the main feed, then I should see a curated list of featured items that catch my attention.
 * Given that I am a buyer, when I click the "Favorite" button on an item, then the item should be added to my Favorites list for later reference.
 * Given that I am a seller, when I mark an item as SOLD!, then it should no longer appear in the active listings.
+
+[ Sarah Manhard ]
+
+User Stories:
+* As a user, I want to post items on the site which can be seen by others so I can sell my product
+* As a user I should only be the only one to edit my posts that are seen by others. 
+* As a user I want to be able to remove items from the site when they either sold or I don't want to sell them anymore
+
+User Scenarios:
+
+*Given that I am a user I want to have a notification that lets me know I have successfully posted an item to the site // maybe too ambitious? 
+*Given that I am a user I want to have a notification that lets me know I have successfully removed an item from the site 
+ 
