@@ -41,6 +41,6 @@ User Stories:
 
 User Scenarios:
 
-*Given that I am a user I want to have a notification that lets me know I have successfully posted an item to the site // maybe too ambitious? 
-*Given that I am a user I want to have a notification that lets me know I have successfully removed an item from the site 
+* Given that I am a user I want to have a notification that lets me know I have successfully posted an item to the site // maybe too ambitious? 
+* Given that I am a user I want to have a notification that lets me know I have successfully removed an item from the site 
  
