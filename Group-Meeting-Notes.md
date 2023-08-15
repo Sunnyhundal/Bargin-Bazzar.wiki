@@ -7,7 +7,14 @@
   * Resources(nouns)
 * Database diagram
 * Wire/mockup
+
 Look at sites for design ideas:
+* [Facebook Market](https://www.facebook.com/marketplace/victoria/)
+* [Varagesale](https://www.varagesale.com/)
+* [OfferUp](https://offerup.com/)
+* [Craigslist](https://victoria.craigslist.org/)
+* [Used.com](https://www.usedvictoria.com/)
+
 
 ### Thursday (Aug 17) 4-6
 * 10 - 15 min stand up
