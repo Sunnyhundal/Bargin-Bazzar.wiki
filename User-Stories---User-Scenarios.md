@@ -27,7 +27,7 @@ User Stories:
 * As a buyer, I want to favourite items to check up on them later, so I can easily keep track of products I'm interested in.
 * As a seller, I want to mark items as SOLD!, because the product is no longer available for purchase.
 
-Use Secnarios:
+Use Scenarios:
 * Given that I am a buyer, when I visit the main feed, then I should see a curated list of featured items that catch my attention.
 * Given that I am a buyer, when I click the "Favorite" button on an item, then the item should be added to my Favorites list for later reference.
 * Given that I am a seller, when I mark an item as SOLD!, then it should no longer appear in the active listings.
