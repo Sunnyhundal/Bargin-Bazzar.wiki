@@ -19,14 +19,17 @@ Look at sites for design ideas:
 ## Functions for user stories:
 
 **Rina:**
+
 * users can filter items by price,
 * send a message via app, email, or text back on negotiations in buying the said item.
 
 **Sarah:**
+
 * post items, which can be seen by others
 * remove items from the site,
 
 **Haijoon:**
+
 * users can see featured items on a main feed,
 * mark items as SOLD!,
 
