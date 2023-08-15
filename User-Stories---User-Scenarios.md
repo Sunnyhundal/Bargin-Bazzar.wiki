@@ -17,3 +17,17 @@ They have the form: Given _____, when ______, then ______.
 eg. Given that I am logged in, when I click favourite on a post, then it is added to my favourites.
 You can also chain on an and to user stories/scenarios
 eg. Given that I am logged in, when I click favourite on a post, then it is added to my favourites and the save icon will change to indicate success.
+
+***
+
+[ Haijoon Kim ]
+
+User Stories: 
+* As a buyer, I want to see featured items on a landing page, because I want to quickly discover interesting products.
+* As a buyer, I want to favourite items to check up on them later, so I can easily keep track of products I'm interested in.
+* As a seller, I want to mark items as SOLD!, because the product is no longer available for purchase.
+
+Use Secnarios:
+* Given that I am a buyer, when I visit the main feed, then I should see a curated list of featured items that catch my attention.
+* Given that I am a buyer, when I click the "Favorite" button on an item, then the item should be added to my Favorites list for later reference.
+* Given that I am a seller, when I mark an item as SOLD!, then it should no longer appear in the active listings.
