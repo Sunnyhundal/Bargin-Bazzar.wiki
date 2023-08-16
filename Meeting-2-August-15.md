@@ -5,8 +5,9 @@
              * -- https://fakerjs.dev/ 
              * -- https://app.diagrams.net/
 
+![Option_8_ drawio](https://github.com/Sunnyhundal/Group-7_Project-8/assets/128875282/662942e5-18bf-4e77-946e-430fbee547a0)
 
-![Option_8_ drawio](https://github.com/Sunnyhundal/Group-7_Project-8/assets/128875282/2e34ec99-50a7-415a-b051-648dbeae421d)
+
 
 ## Questions for Warren
 * Go over our ERD? do we have the correct connections? 
