@@ -24,7 +24,7 @@
 * POST /user
 * PUT /user/: id
 
-
+*
 
 * GET /items
 * GET /items/: id
@@ -32,7 +32,7 @@
 * PUT /items/: id
 * DELETE /items/: id
 
-
+*
 
 * GET /favorites
 * POST /favorites
