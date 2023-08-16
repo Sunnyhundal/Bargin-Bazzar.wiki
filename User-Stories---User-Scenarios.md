@@ -60,7 +60,7 @@ User Stories:
 
 
 User Scenario
-* Given that I am a user/buyer on the online store, when I am searching for item, then I want to be able to filter items by price, so that I can easily find shoes that fit within my budget
+* Given that I am a user/buyer on the online store, when I am searching for item, then I want to be able to filter items by price, so that I can easily find items that fit within my budget
 * Given that I am a user/buyer interested in purchasing an item, when I navigate to the product page, then I want to find a "Negotiation" option that allows me to send a negotiation message to the seller regarding the item's price and purchase terms.
 
  
