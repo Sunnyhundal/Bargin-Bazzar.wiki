@@ -6,6 +6,6 @@
              * -- https://app.diagrams.net/
 
 
+![Option_8_ drawio](https://github.com/Sunnyhundal/Group-7_Project-8/assets/128875282/2e34ec99-50a7-415a-b051-648dbeae421d)
 
  
-![Option_8_ERD drawio](https://github.com/Sunnyhundal/Group-7_Project-8/assets/128875282/82138994-96fa-4831-a163-64792be9f987)
