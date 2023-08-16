@@ -45,12 +45,17 @@ User Scenarios:
 * Given that I am a user I want to have a notification that lets me know I have successfully removed an item from the site 
 
 [ Amandip Hundal ]
-
+User Stories:
 * As a user, I want to be able to favourite items, because I might want to view them later when I have more time.
 * As a user, I shouldn’t be able to view other users’ favourite items, because these favourite items are not mine
-
 * As a user, I want to be able to send messages to the user listing the item (seller), because I want to purchase the item.
 * As a user, I should not be able to view messages exchanged by other users, because that would be a violation of others’ privacy
+
+User Scenarios:
+
+* Given that I am a user (buyer), when I find an item that I might want to buy, then it would be nice to have a single place to view all my favourite items.
+* Given that I am a user (buyer/seller) that is interested in an item, when I exchange messages with other users, then I’m expecting that only the other party and I can see messages sent to each other.
+
 
 [ Rina Inada ]
 
