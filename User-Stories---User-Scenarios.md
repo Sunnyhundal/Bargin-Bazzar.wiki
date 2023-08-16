@@ -54,7 +54,7 @@ User Scenarios:
 
 [ Rina Inada ]
 
-user Stories:
+User Stories:
 * As a user/buyer, I want to be able to filter items by price so that I can easily find products within budget. 
 * As a potential buyer, I want the ability to send negotiation messages through the app, email, or text to discuss purchasing terms for a specific item.
 
