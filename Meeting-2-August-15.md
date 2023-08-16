@@ -1,10 +1,11 @@
 ## NOTES FROM MEETING 
 * User can be buyer or seller
 * what is an Item -- --> status (sold/Pending/ available) title -> description -> price
-* useful links -- https://fakestoreapi.com/
-             * -- https://fakerjs.dev/ 
-             * -- https://app.diagrams.net/
-             * -- https://github.com/airbnb/javascript#naming-conventions
+* useful links 
+    * https://fakestoreapi.com/
+    * https://fakerjs.dev/ 
+    * https://app.diagrams.net/
+    * https://github.com/airbnb/javascript#naming-conventions
 
 
 ![Option_8_ drawio](https://github.com/Sunnyhundal/Group-7_Project-8/assets/128875282/662942e5-18bf-4e77-946e-430fbee547a0)
