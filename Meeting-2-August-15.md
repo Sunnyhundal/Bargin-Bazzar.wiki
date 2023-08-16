@@ -13,6 +13,26 @@
 * Go over our ERD? do we have the correct connections? 
 * is our favourite box off with the connections?
 * Do we need to include our message box somehow? or could we use the messaging in an outside format eg. Buyer would hit 'contact seller' and that would email the seller or does it have to be in app conversation? 
+* should we be using PATCH in the routes?
+
+# Routes (CRUD) 
+* GET /user/: id
+POST / user
+PUT/ User/ : id
+
+GET /user/: id
+POST /user
+PUT /user/: id
+
+GET /items
+GET /items/: id
+POST /items
+PUT /items/: id
+DELETE /items/: id
+
+GET /favorites
+POST /favorites
+PUT /favorites/: id  
 
 
 
