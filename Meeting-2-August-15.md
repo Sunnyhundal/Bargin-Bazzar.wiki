@@ -8,4 +8,12 @@
 
 ![Option_8_ drawio](https://github.com/Sunnyhundal/Group-7_Project-8/assets/128875282/2e34ec99-50a7-415a-b051-648dbeae421d)
 
+## Questions for Warren
+* Go over our ERD? do we have the correct connections? 
+* is our favourite box off with the connections?
+* Do we need to include our message box somehow? or could we use the messaging in an outside format eg. Buyer would hit 'contact seller' and that would email the seller or does it have to be in app conversation? 
+
+
+
+
  
