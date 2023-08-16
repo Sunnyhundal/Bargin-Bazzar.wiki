@@ -49,4 +49,7 @@ Look at sites for design ideas:
 ***
 ## NOTES FROM MEETING 
 * User can be buyer or seller
+* what is an Item -- title -> description -> price
+
+
 
