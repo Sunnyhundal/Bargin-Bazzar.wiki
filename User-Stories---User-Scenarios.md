@@ -52,4 +52,10 @@ User Scenarios:
 * As a user, I want to be able to send messages to the user listing the item (seller), because I want to purchase the item.
 * As a user, I should not be able to view messages exchanged by other users, because that would be a violation of others’ privacy
 
+[ Rina Inada ]
+
+user Stories:
+* As a user/buyer, I want to be able to filter items by price so that I can easily find products within budget. 
+* As a potential buyer, I want the ability to send negotiation messages through the app, email, or text to discuss purchasing terms for a specific item.
+
  
