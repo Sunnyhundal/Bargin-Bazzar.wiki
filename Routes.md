@@ -1,18 +1,18 @@
-### Item
-* GET   /items
-* GET   /items/:id
-* POST  /items/:id/ or /items/:id/edit
-* POST  /items/
-* POST  /items/:id/delete
+### Users
+* B -- GET   /users
+* R -- GET   /users/:id
+* E -- POST  /users/:id/ or /users/:id/edit
+* A -- POST  /users/
+* D -- POST  /users/:id/delete
 
-### User
-* GET   /users
-* GET   /users/:id
-* POST  /users/:id/ or /users/:id/edit
-* POST  /users/
-* POST  /users/:id/delete
+### Items
+* B -- GET   /items
+* R -- GET   /items/:id
+* E -- POST  /items/:id/ or /items/:id/edit
+* A -- POST  /items/
+* D -- POST  /items/:id/delete
 
 ### Favorites
-* GET   /favourites
-* POST  /favourites
-* PUT   /favourites/:id 
+* BR?  GET   /favourites
+* A -- POST  /favourites
+* E -- PUT   /favourites/:id 
