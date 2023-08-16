@@ -47,6 +47,6 @@ Look at sites for design ideas:
 
 
 ***
-*** NOTES FROM MEETING 
+## NOTES FROM MEETING 
 * User can be buyer or seller
 
