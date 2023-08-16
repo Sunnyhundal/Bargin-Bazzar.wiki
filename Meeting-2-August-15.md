@@ -17,22 +17,22 @@
 
 # Routes (CRUD) 
 * GET /user/: id
-POST / user
-PUT/ User/ : id
+* POST / user
+* PUT/ User/ : id
 
-GET /user/: id
-POST /user
-PUT /user/: id
+* GET /user/: id
+* POST /user
+* PUT /user/: id
 
-GET /items
-GET /items/: id
-POST /items
-PUT /items/: id
-DELETE /items/: id
+* GET /items
+* GET /items/: id
+* POST /items
+* PUT /items/: id
+* DELETE /items/: id
 
-GET /favorites
-POST /favorites
-PUT /favorites/: id  
+* GET /favorites
+* POST /favorites
+* PUT /favorites/: id  
 
 
 
