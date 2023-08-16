@@ -14,6 +14,7 @@
 * is our favourite box off with the connections?
 * Do we need to include our message box somehow? or could we use the messaging in an outside format eg. Buyer would hit 'contact seller' and that would email the seller or does it have to be in app conversation? 
 * should we be using PATCH in the routes?
+* Set up Project Structures and Naming Conventions Together? please clarify
 
 # Routes (CRUD) 
 * GET /user/: id
