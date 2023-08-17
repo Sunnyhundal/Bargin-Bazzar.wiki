@@ -9,10 +9,11 @@
 * B -- GET   /items
 * R -- GET   /items/:id
 * E -- POST  /items/:id/ or /items/:id/edit
+* E -- GET   /items/:id/edit
 * A -- POST  /items/
 * D -- POST  /items/:id/delete
 
 ### Favorites
-* BR?  GET   /favourites
-* A -- POST  /favourites
-* E -- PUT   /favourites/:id 
+* B -- GET    /favourites
+* A -- POST   /favourites/:id or input, req.body or req.param
+* D -- DELETE /favourites/:id/delete
