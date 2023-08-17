@@ -27,3 +27,6 @@
 * need to update database to support image carousel
 * if that is chosen, need to implement jquery to make it spin
 * otherwise update wireframe
+
+#### wireframe update choices 
+* can make CSS to make mail2 link look like a button to feel more natural and remove contact seller page
