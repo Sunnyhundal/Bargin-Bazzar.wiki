@@ -23,7 +23,7 @@
 #### Naming Conventions
 * make sure we decide as a team what we are naming everything and that it all matches 
 
-## Database choices
-** need to update database to support image carousel
-** if that is chosen, need to implement jquery to make it spin
-** otherwise update wireframe
+#### Database choices
+* need to update database to support image carousel
+* if that is chosen, need to implement jquery to make it spin
+* otherwise update wireframe
