@@ -1,5 +1,5 @@
 ## Message system options
-* sendgrid -api: will have code snippet or library
+* sendgrid -api: will have code snippet or library (this is more complex than 2nd option)
 * HTML -mail2 (simplest) 
 
 * if group wants to, we can make an in-app messaging system but otherwise, refer to the options above 
