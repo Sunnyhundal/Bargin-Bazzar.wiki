@@ -1,0 +1,24 @@
+## Message system options
+* sendgrid -api: will have code snippet or library
+* HTML -mail2 (simplest) 
+
+* if group wants to, we can make an in-app messaging system but otherwise, refer to the options above 
+
+## General Notes 
+* building MVP (think demo) 
+* the core idea of app is that users can make their items, favourite, buy and sell 
+* Will use R as a login but not as proper read in demo. 
+* Have 1 person logged in on one window as buyer an one logged in as seller during demo
+* 
+
+## Routes
+* can remove almost all user routes
+* choose one for favourite: req body or req param
+
+## Questions
+* Can use PUT over Patch 
+* use boolean instead of ENUM in items table
+* Can leave password column in user table but will not use in demo 
+
+# Naming Convetions
+* make sure we decide as a team what we are naming everything and that it all matches 
