@@ -20,5 +20,5 @@
 * use boolean instead of ENUM in items table
 * Can leave password column in user table but will not use in demo 
 
-#### Naming Convetions
+#### Naming Conventions
 * make sure we decide as a team what we are naming everything and that it all matches 
