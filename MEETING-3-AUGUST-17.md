@@ -3,6 +3,8 @@ https://www.mockaroo.com/
 * creates mock data
 https://www.varonis.com/blog/git-branching#:~:text=To%20merge%20branches%20locally%2C%20use,branch%20into%20the%20main%20branch.
 * git branching
+https://www.digitalocean.com/community/tutorials/how-to-create-a-pull-request-on-github
+* git pull requests and further git commands
 
 ## Naming Convention Decision
 * Going forward we will be using underscore rather than camelcase 
