@@ -20,5 +20,5 @@ https://www.varonis.com/blog/git-branching#:~:text=To%20merge%20branches%20local
 1) git pull upstream master (update local repo from Github)
 2) Make edits, save, git add, and git commit all in your local repo
 3)git push origin master (push changes from local repo)
-4) pull request (update the local repo from your fork)
+4) pull request ( update the local repo from your fork)
 
