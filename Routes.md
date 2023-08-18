@@ -1,14 +1,11 @@
 # Update: 8/17
 
 | Route name | URL             | HTTP verb | Description                                 |
-|------------|-----------------|-----------|---------------------------------------------|
 | Read       | /users/:userId  | GET       | Display a user profile                      |
-|------------|-----------------|-----------|---------------------------------------------|
 | Read       | /items          | GET       | Display a list of all items                 |
 | Create     | /items          | POST      | Add new item to database, then redirect     |
 | Update     | /items/:itemId  | PUT       | Update a particular item, then redirect     |
 | Destroy    | /items/:itemId  | DELETE    | Delete a particular item, then redirect     |
-|------------|-----------------|-----------|---------------------------------------------|
 | Read       | /favorites      | GET       | Display a list of favorites                 |
 | Create     | /favorites/:id  | POST      | Add an item to favorites, then redirect     |
 | Destroy    | /favorites/:id  | DELETE    | Delete an item from favorites, then redirect|
