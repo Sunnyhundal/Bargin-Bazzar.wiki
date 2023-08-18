@@ -1,6 +1,8 @@
 ## Useful Links
 https://www.mockaroo.com/
 * creates mock data
+https://www.varonis.com/blog/git-branching#:~:text=To%20merge%20branches%20locally%2C%20use,branch%20into%20the%20main%20branch.
+* git branching
 
 ## Naming Convention Decision
 * Going forward we will be using underscore rather than camelcase 
@@ -13,4 +15,10 @@ https://www.mockaroo.com/
 5) git push (should push remote repo to github)
 6) check github to see if it worked
 7) message people to let them know they need to update their copy of the repo
+
+#### HOW TO PULL A BRANCH FROM GITHUB TO REMOTE LOCAL REPO
+1) git pull upstream master (update local repo from Github)
+2) Make edits, save, git add, and git commit all in your local repo
+3)git push origin master (push changes from local repo)
+4) pull request (update the local repo from your fork)
 
