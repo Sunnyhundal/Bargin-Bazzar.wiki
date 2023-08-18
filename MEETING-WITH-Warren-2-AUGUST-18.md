@@ -4,3 +4,7 @@
 * Do we break tasks down by BREAD?
 * Do we need register form page?
 * favorites -- instead of create and edit, create and delete would be ok?
+
+##
+* need a very basic sign in page to let user sign in for demo (app.get) 
+* can use a link that signs user in when it is used
