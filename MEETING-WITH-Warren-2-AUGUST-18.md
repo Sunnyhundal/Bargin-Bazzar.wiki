@@ -8,5 +8,5 @@
 ##
 * need a very basic sign in page to let user sign in for demo (app.get) 
 * can use a link that signs user in when it is used
-* will net a get items/:ItemsId/edit 
-* will need a get items/:itemsNew
+* will net a get items/:ItemId/edit 
+* will need a get items/:itemNew
