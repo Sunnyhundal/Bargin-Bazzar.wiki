@@ -5,6 +5,9 @@ https://www.varonis.com/blog/git-branching#:~:text=To%20merge%20branches%20local
 * git branching
 https://www.digitalocean.com/community/tutorials/how-to-create-a-pull-request-on-github
 * git pull requests and further git commands
+https://stackoverflow.com/questions/19085807/please-enter-a-commit-message-to-explain-why-this-merge-is-necessary-especially
+*how to get out of VI (that scary screen that pops up and you can't get out of)
+
 
 ## Naming Convention Decision
 * Going forward we will be using underscore rather than camelcase 
