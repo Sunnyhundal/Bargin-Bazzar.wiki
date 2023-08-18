@@ -1,4 +1,4 @@
-# Update: 8/17
+## Update: 8/17
 
 | Route name | URL             | HTTP verb | Description                                 |
 |------------|-----------------|-----------|---------------------------------------------|
@@ -17,7 +17,8 @@
 * Do we need register form page?
 * favorites -- instead of create and edit, create and delete would be ok? 
 
-------------------------------------------------------------------------------------------
+***
+
 ### Users
 * B -- GET   /users
 * R -- GET   /users/:id
