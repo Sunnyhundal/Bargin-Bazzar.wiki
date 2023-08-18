@@ -13,11 +13,13 @@
 | Create     | /favorites/:id  | POST      | Add an item to favorites, then redirect     |
 | Destroy    | /favorites/:id  | DELETE    | Delete an item from favorites, then redirect|
 
-## Questions
+### Questions
 * Do we need register form page?
 * favorites -- instead of create and edit, create and delete would be ok? 
 
 ***
+
+## Meeting 2
 
 ### Users
 * B -- GET   /users
