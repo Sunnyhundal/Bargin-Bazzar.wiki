@@ -17,7 +17,6 @@
 * Do we need register form page?
 * favorites -- instead of create and edit, create and delete would be ok? 
 
-***
 
 ## Meeting 2
 
