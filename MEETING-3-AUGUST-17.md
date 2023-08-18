@@ -22,7 +22,7 @@ https://stackoverflow.com/questions/19085807/please-enter-a-commit-message-to-ex
 7) message people to let them know they need to update their copy of the repo
 
 #### HOW TO PULL A BRANCH FROM GITHUB TO REMOTE LOCAL REPO
-1) git pull upstream master (update local repo from Github)
+1) git pull (update local repo from Github)
 2) Make edits, save, git add, and git commit all in your local repo
 3) git push origin master (push changes from local repo)
 4) pull request ( update the local repo from your fork)
