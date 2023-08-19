@@ -5,7 +5,8 @@
 | Read       | /users/:userId  | GET       | Display a user profile                      |
 |            |                 |           |                                             |
 | Read       | /items          | GET       | Display a list of all items                 |
-| Create     | /items          | POST      | Add new item to database, then redirect     |
+| Create     | /items/new      | POST      | Add new item to database, then redirect     |
+| Read       | /items/:itemId  | GET       |                                             |
 | Update     | /items/:itemId  | PUT       | Update a particular item, then redirect     |
 | Destroy    | /items/:itemId  | DELETE    | Delete a particular item, then redirect     |
 |            |                 |           |                                             |
