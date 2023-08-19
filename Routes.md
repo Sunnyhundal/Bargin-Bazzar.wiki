@@ -6,8 +6,8 @@
 |            |                      |           |                                             |
 | Read       | /items               | GET       | Display a list of all items                 |
 | Create     | /items/new           | POST      | Add new item to database, then redirect     |
-| READ       | /items/new           | GET       | Display add new item page                   |
-| Read       | /items/:itemId/edit  | GET       | Display a edit item page                    |
+| READ       | /items/new           | GET       | Display a page for sellers to add new item  |
+| Read       | /items/:itemId/edit  | GET       | Displays a page to edit a specific item     |
 | Update     | /items/:itemId       | PUT       | Update a particular item, then redirect     |
 | Destroy    | /items/:itemId       | DELETE    | Delete a particular item, then redirect     |
 |            |                      |           |                                             |
