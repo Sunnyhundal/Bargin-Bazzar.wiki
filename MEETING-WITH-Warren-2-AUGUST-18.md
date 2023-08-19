@@ -10,3 +10,6 @@
 * can use a link that signs user in when it is used
 * will net a get items/:itemId/edit 
 * will need a get items/:itemNew
+
+#### useful links 
+https://www.postgresql.org/docs/current/datatype-datetime.html
